@@ -1,0 +1,29 @@
+test_agent_count (test_framework.FrameworkTests.test_agent_count) ... ok
+test_benchmark_empty (test_framework.FrameworkTests.test_benchmark_empty) ... ok
+test_benchmark_synthetic (test_framework.FrameworkTests.test_benchmark_synthetic) ... ok
+test_catalog (test_framework.FrameworkTests.test_catalog) ... ok
+test_catalog_size (test_framework.FrameworkTests.test_catalog_size) ... ok
+test_gate_95 (test_framework.FrameworkTests.test_gate_95) ... ok
+test_gate_blocked (test_framework.FrameworkTests.test_gate_blocked) ... ok
+test_gate_positive_synthetic (test_framework.FrameworkTests.test_gate_positive_synthetic) ... ok
+test_gate_revision (test_framework.FrameworkTests.test_gate_revision) ... ok
+test_gate_unknown (test_framework.FrameworkTests.test_gate_unknown) ... ok
+test_guard (test_framework.FrameworkTests.test_guard) ... ok
+test_guard_malformed (test_framework.FrameworkTests.test_guard_malformed) ... ok
+test_guard_normal (test_framework.FrameworkTests.test_guard_normal) ... ok
+test_guard_secret (test_framework.FrameworkTests.test_guard_secret) ... ok
+test_install_all_profiles (test_framework.FrameworkTests.test_install_all_profiles) ... ok
+test_install_collision (test_framework.FrameworkTests.test_install_collision) ... ok
+test_invalid_limit (test_framework.FrameworkTests.test_invalid_limit) ... ok
+test_limit (test_framework.FrameworkTests.test_limit) ... ok
+test_narrow_task (test_framework.FrameworkTests.test_narrow_task) ... ok
+test_profile (test_framework.FrameworkTests.test_profile) ... ok
+test_profile_count (test_framework.FrameworkTests.test_profile_count) ... ok
+test_routing (test_framework.FrameworkTests.test_routing) ... ok
+test_uninstall_changed (test_framework.FrameworkTests.test_uninstall_changed) ... ok
+test_unknown (test_framework.FrameworkTests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.011s
+
+OK

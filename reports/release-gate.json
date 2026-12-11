@@ -1,0 +1,17 @@
+{
+  "revision": "b0a0bcdd00816938dd4ce0d038a1b80b6e3e2a6de7432ca0ad24e40cdcd2b158",
+  "score": null,
+  "release_allowed": false,
+  "reasons": [
+    "evidence-based score not strictly above 95",
+    "blocked gate: critical_tests",
+    "blocked gate: schemas",
+    "blocked gate: security",
+    "blocked gate: secrets",
+    "blocked gate: no_blockers",
+    "blocked gate: independent_review",
+    "blocked gate: smoke",
+    "blocked gate: baseline",
+    "blocked gate: holdout"
+  ]
+}

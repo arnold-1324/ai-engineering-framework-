@@ -1,0 +1,1332 @@
+[
+  {
+    "name": "principal-architect",
+    "domain": "architecture",
+    "description": "Use for ambiguous or cross-domain engineering work. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "architecture",
+      "system design",
+      "architect"
+    ],
+    "path": "plugins/engineering-core/skills/principal-architect/SKILL.md"
+  },
+  {
+    "name": "requirements-discovery",
+    "domain": "architecture",
+    "description": "Use for unclear business requirements or greenfield initiatives. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "requirements",
+      "ambiguous",
+      "greenfield"
+    ],
+    "path": "plugins/engineering-core/skills/requirements-discovery/SKILL.md"
+  },
+  {
+    "name": "skill-router",
+    "domain": "architecture",
+    "description": "Use for selection of skills for a new or evolving task. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "routing",
+      "skills",
+      "context"
+    ],
+    "path": "plugins/engineering-core/skills/skill-router/SKILL.md"
+  },
+  {
+    "name": "high-level-system-design",
+    "domain": "architecture",
+    "description": "Use for design of system boundaries and topology. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "hld",
+      "system design",
+      "high traffic"
+    ],
+    "path": "plugins/engineering-core/skills/high-level-system-design/SKILL.md"
+  },
+  {
+    "name": "low-level-design",
+    "domain": "architecture",
+    "description": "Use for complex component implementation requiring precise contracts. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "lld",
+      "component design",
+      "state machine"
+    ],
+    "path": "plugins/engineering-core/skills/low-level-design/SKILL.md"
+  },
+  {
+    "name": "clean-architecture",
+    "domain": "architecture",
+    "description": "Use for dependency direction or boundary problems. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "clean architecture",
+      "layering",
+      "dependency direction"
+    ],
+    "path": "plugins/engineering-core/skills/clean-architecture/SKILL.md"
+  },
+  {
+    "name": "modular-monolith",
+    "domain": "architecture",
+    "description": "Use for single deployment with multiple business capabilities. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "monolith",
+      "modular",
+      "small service"
+    ],
+    "path": "plugins/engineering-core/skills/modular-monolith/SKILL.md"
+  },
+  {
+    "name": "microservices-architecture",
+    "domain": "architecture",
+    "description": "Use for independently deployable service boundaries. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "microservices",
+      "service boundaries",
+      "service decomposition"
+    ],
+    "path": "plugins/engineering-core/skills/microservices-architecture/SKILL.md"
+  },
+  {
+    "name": "domain-driven-design",
+    "domain": "architecture",
+    "description": "Use for complex business rules and bounded contexts. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "ddd",
+      "bounded context",
+      "aggregate"
+    ],
+    "path": "plugins/engineering-core/skills/domain-driven-design/SKILL.md"
+  },
+  {
+    "name": "api-led-connectivity",
+    "domain": "architecture",
+    "description": "Use for integration platform with system process or experience APIs. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "api-led",
+      "system api",
+      "process api",
+      "experience api",
+      "bff"
+    ],
+    "path": "plugins/engineering-core/skills/api-led-connectivity/SKILL.md"
+  },
+  {
+    "name": "event-driven-architecture",
+    "domain": "architecture",
+    "description": "Use for asynchronous workflows and domain event integration. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "event-driven",
+      "domain events",
+      "outbox"
+    ],
+    "path": "plugins/engineering-core/skills/event-driven-architecture/SKILL.md"
+  },
+  {
+    "name": "distributed-systems",
+    "domain": "architecture",
+    "description": "Use for cross-node coordination and consistency decisions. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "distributed",
+      "partition",
+      "consensus"
+    ],
+    "path": "plugins/engineering-core/skills/distributed-systems/SKILL.md"
+  },
+  {
+    "name": "design-pattern-selection",
+    "domain": "architecture",
+    "description": "Use for recurring design problem with candidate patterns. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "design pattern",
+      "factory",
+      "adapter",
+      "cqrs",
+      "saga"
+    ],
+    "path": "plugins/engineering-core/skills/design-pattern-selection/SKILL.md"
+  },
+  {
+    "name": "code-quality",
+    "domain": "architecture",
+    "description": "Use for review or implementation with readability concerns. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "code quality",
+      "clean code",
+      "maintainability"
+    ],
+    "path": "plugins/engineering-core/skills/code-quality/SKILL.md"
+  },
+  {
+    "name": "code-simplification",
+    "domain": "architecture",
+    "description": "Use for overengineered or duplicated application code. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "simplify",
+      "overengineer",
+      "unnecessary abstraction"
+    ],
+    "path": "plugins/engineering-core/skills/code-simplification/SKILL.md"
+  },
+  {
+    "name": "legacy-modernization",
+    "domain": "architecture",
+    "description": "Use for incremental migration of legacy applications. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "legacy",
+      "modernization",
+      "migration",
+      ".net framework"
+    ],
+    "path": "plugins/engineering-core/skills/legacy-modernization/SKILL.md"
+  },
+  {
+    "name": "architecture-review",
+    "domain": "architecture",
+    "description": "Use for review of proposed or existing architecture. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "architecture review",
+      "design review"
+    ],
+    "path": "plugins/engineering-core/skills/architecture-review/SKILL.md"
+  },
+  {
+    "name": "csharp-engineering",
+    "domain": "dotnet",
+    "description": "Use for C# implementation or refactoring. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "c#",
+      "csharp",
+      ".cs"
+    ],
+    "path": "plugins/engineering-core/skills/csharp-engineering/SKILL.md"
+  },
+  {
+    "name": "aspnet-core-web-api",
+    "domain": "dotnet",
+    "description": "Use for ASP.NET Core endpoint and middleware changes. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "asp.net",
+      "aspnet",
+      "web api",
+      "crud endpoint"
+    ],
+    "path": "plugins/engineering-core/skills/aspnet-core-web-api/SKILL.md"
+  },
+  {
+    "name": "api-contract-design",
+    "domain": "dotnet",
+    "description": "Use for public API schema or contract evolution. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "openapi",
+      "api contract",
+      "versioning"
+    ],
+    "path": "plugins/engineering-core/skills/api-contract-design/SKILL.md"
+  },
+  {
+    "name": "rest-grpc-graphql-selection",
+    "domain": "dotnet",
+    "description": "Use for choosing API protocol. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "grpc",
+      "graphql",
+      "rest protocol"
+    ],
+    "path": "plugins/engineering-core/skills/rest-grpc-graphql-selection/SKILL.md"
+  },
+  {
+    "name": "dependency-injection",
+    "domain": "dotnet",
+    "description": "Use for service lifetimes and composition. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "dependency injection",
+      "captive dependency",
+      "lifetime",
+      "di lifetime"
+    ],
+    "path": "plugins/engineering-core/skills/dependency-injection/SKILL.md"
+  },
+  {
+    "name": "asynchronous-programming",
+    "domain": "dotnet",
+    "description": "Use for async .NET IO and cancellation. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "async await",
+      "cancellationtoken",
+      "task.whenall"
+    ],
+    "path": "plugins/engineering-core/skills/asynchronous-programming/SKILL.md"
+  },
+  {
+    "name": "entity-framework-core",
+    "domain": "dotnet",
+    "description": "Use for EF Core data access and query tuning. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "ef core",
+      "entity framework",
+      "n+1",
+      "dbcontext"
+    ],
+    "path": "plugins/engineering-core/skills/entity-framework-core/SKILL.md"
+  },
+  {
+    "name": "dapper",
+    "domain": "dotnet",
+    "description": "Use for parameterized SQL access with Dapper. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "dapper",
+      "raw sql mapping"
+    ],
+    "path": "plugins/engineering-core/skills/dapper/SKILL.md"
+  },
+  {
+    "name": "linq",
+    "domain": "dotnet",
+    "description": "Use for LINQ queries and projections. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "linq",
+      "iqueryable",
+      "ienumerable"
+    ],
+    "path": "plugins/engineering-core/skills/linq/SKILL.md"
+  },
+  {
+    "name": "domain-modeling",
+    "domain": "dotnet",
+    "description": "Use for domain entities and invariant implementation. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "domain model",
+      "entity",
+      "value object"
+    ],
+    "path": "plugins/engineering-core/skills/domain-modeling/SKILL.md"
+  },
+  {
+    "name": "authentication-authorization",
+    "domain": "dotnet",
+    "description": "Use for access control in backend applications. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "authorization",
+      "authentication",
+      "idor",
+      "access control"
+    ],
+    "path": "plugins/engineering-core/skills/authentication-authorization/SKILL.md"
+  },
+  {
+    "name": "oauth-oidc-jwt",
+    "domain": "dotnet",
+    "description": "Use for OAuth OIDC or JWT integration. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "jwt",
+      "oauth",
+      "oidc",
+      "refresh token"
+    ],
+    "path": "plugins/engineering-core/skills/oauth-oidc-jwt/SKILL.md"
+  },
+  {
+    "name": "background-services",
+    "domain": "dotnet",
+    "description": "Use for .NET hosted workers and scheduled processing. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "background service",
+      "hosted service",
+      "worker"
+    ],
+    "path": "plugins/engineering-core/skills/background-services/SKILL.md"
+  },
+  {
+    "name": "concurrency-thread-safety",
+    "domain": "dotnet",
+    "description": "Use for shared mutable state or concurrency defects in .NET. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "thread safety",
+      "race condition",
+      "lock",
+      "concurrency"
+    ],
+    "path": "plugins/engineering-core/skills/concurrency-thread-safety/SKILL.md"
+  },
+  {
+    "name": "dotnet-testing",
+    "domain": "dotnet",
+    "description": "Use for .NET unit and integration testing. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "dotnet test",
+      "xunit",
+      "nunit"
+    ],
+    "path": "plugins/engineering-core/skills/dotnet-testing/SKILL.md"
+  },
+  {
+    "name": "dotnet-performance",
+    "domain": "dotnet",
+    "description": "Use for measured .NET CPU memory or latency bottlenecks. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "benchmarkdotnet",
+      ".net performance",
+      "thread pool"
+    ],
+    "path": "plugins/engineering-core/skills/dotnet-performance/SKILL.md"
+  },
+  {
+    "name": "dotnet-observability",
+    "domain": "dotnet",
+    "description": "Use for .NET telemetry and diagnostics. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "ilogger",
+      "activitysource",
+      ".net tracing"
+    ],
+    "path": "plugins/engineering-core/skills/dotnet-observability/SKILL.md"
+  },
+  {
+    "name": "api-resilience",
+    "domain": "dotnet",
+    "description": "Use for outbound HTTP dependency failures. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "resilience",
+      "retry",
+      "circuit breaker",
+      "httpclient"
+    ],
+    "path": "plugins/engineering-core/skills/api-resilience/SKILL.md"
+  },
+  {
+    "name": "package-dependency-management",
+    "domain": "dotnet",
+    "description": "Use for .NET package updates and compatibility. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "nuget",
+      "package reference",
+      "dependency upgrade"
+    ],
+    "path": "plugins/engineering-core/skills/package-dependency-management/SKILL.md"
+  },
+  {
+    "name": "react-engineering",
+    "domain": "react",
+    "description": "Use for React component and feature implementation. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "react",
+      "jsx",
+      "component"
+    ],
+    "path": "plugins/engineering-core/skills/react-engineering/SKILL.md"
+  },
+  {
+    "name": "typescript-engineering",
+    "domain": "react",
+    "description": "Use for TypeScript contracts and type safety. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "typescript",
+      "tsc",
+      ".ts"
+    ],
+    "path": "plugins/engineering-core/skills/typescript-engineering/SKILL.md"
+  },
+  {
+    "name": "micro-frontend-architecture",
+    "domain": "react",
+    "description": "Use for independent frontend deployments or ownership. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "micro-frontend",
+      "micro frontend",
+      "mfe"
+    ],
+    "path": "plugins/engineering-core/skills/micro-frontend-architecture/SKILL.md"
+  },
+  {
+    "name": "module-federation",
+    "domain": "react",
+    "description": "Use for runtime composition of remote frontend bundles. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "module federation",
+      "remote entry",
+      "federation"
+    ],
+    "path": "plugins/engineering-core/skills/module-federation/SKILL.md"
+  },
+  {
+    "name": "frontend-state-management",
+    "domain": "react",
+    "description": "Use for complex React state and server data. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "redux",
+      "state management",
+      "server state"
+    ],
+    "path": "plugins/engineering-core/skills/frontend-state-management/SKILL.md"
+  },
+  {
+    "name": "frontend-api-integration",
+    "domain": "react",
+    "description": "Use for frontend network calls and API contracts. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "frontend api",
+      "fetch",
+      "react query"
+    ],
+    "path": "plugins/engineering-core/skills/frontend-api-integration/SKILL.md"
+  },
+  {
+    "name": "frontend-authentication",
+    "domain": "react",
+    "description": "Use for browser authentication and session flow. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "frontend auth",
+      "login",
+      "session cookie"
+    ],
+    "path": "plugins/engineering-core/skills/frontend-authentication/SKILL.md"
+  },
+  {
+    "name": "frontend-performance",
+    "domain": "react",
+    "description": "Use for slow frontend rendering or loading. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "rerender",
+      "bundle",
+      "lcp",
+      "frontend performance"
+    ],
+    "path": "plugins/engineering-core/skills/frontend-performance/SKILL.md"
+  },
+  {
+    "name": "frontend-testing",
+    "domain": "react",
+    "description": "Use for React UI behavior verification. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "frontend test",
+      "playwright",
+      "react testing"
+    ],
+    "path": "plugins/engineering-core/skills/frontend-testing/SKILL.md"
+  },
+  {
+    "name": "accessibility",
+    "domain": "react",
+    "description": "Use for accessible user interface design and audit. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "accessibility",
+      "a11y",
+      "wcag"
+    ],
+    "path": "plugins/engineering-core/skills/accessibility/SKILL.md"
+  },
+  {
+    "name": "design-system-integration",
+    "domain": "react",
+    "description": "Use for reusable UI components and tokens. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "design system",
+      "design token",
+      "component library"
+    ],
+    "path": "plugins/engineering-core/skills/design-system-integration/SKILL.md"
+  },
+  {
+    "name": "frontend-security",
+    "domain": "react",
+    "description": "Use for browser attack surface and untrusted content. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "xss",
+      "csp",
+      "frontend security"
+    ],
+    "path": "plugins/engineering-core/skills/frontend-security/SKILL.md"
+  },
+  {
+    "name": "frontend-observability",
+    "domain": "react",
+    "description": "Use for client telemetry and error monitoring. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "web vitals",
+      "frontend observability",
+      "error boundary"
+    ],
+    "path": "plugins/engineering-core/skills/frontend-observability/SKILL.md"
+  },
+  {
+    "name": "python-engineering",
+    "domain": "python-ml",
+    "description": "Use for Python application implementation and refactoring. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "python",
+      ".py",
+      "python code"
+    ],
+    "path": "plugins/engineering-core/skills/python-engineering/SKILL.md"
+  },
+  {
+    "name": "fastapi-backend",
+    "domain": "python-ml",
+    "description": "Use for FastAPI endpoints and backend services. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "fastapi",
+      "asgi",
+      "python api"
+    ],
+    "path": "plugins/engineering-core/skills/fastapi-backend/SKILL.md"
+  },
+  {
+    "name": "python-async-concurrency",
+    "domain": "python-ml",
+    "description": "Use for Python concurrent IO and CPU work. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "asyncio",
+      "python concurrency",
+      "event loop"
+    ],
+    "path": "plugins/engineering-core/skills/python-async-concurrency/SKILL.md"
+  },
+  {
+    "name": "python-testing",
+    "domain": "python-ml",
+    "description": "Use for Python test coverage and regression verification. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "pytest",
+      "python test"
+    ],
+    "path": "plugins/engineering-core/skills/python-testing/SKILL.md"
+  },
+  {
+    "name": "python-performance",
+    "domain": "python-ml",
+    "description": "Use for Python performance bottlenecks. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "python performance",
+      "vectorization",
+      "cprofile"
+    ],
+    "path": "plugins/engineering-core/skills/python-performance/SKILL.md"
+  },
+  {
+    "name": "data-engineering",
+    "domain": "python-ml",
+    "description": "Use for reliable data ingestion and transformation pipelines. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "data pipeline",
+      "etl",
+      "elt"
+    ],
+    "path": "plugins/engineering-core/skills/data-engineering/SKILL.md"
+  },
+  {
+    "name": "exploratory-data-analysis",
+    "domain": "python-ml",
+    "description": "Use for understanding dataset quality and distributions. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "eda",
+      "exploratory data",
+      "data profiling"
+    ],
+    "path": "plugins/engineering-core/skills/exploratory-data-analysis/SKILL.md"
+  },
+  {
+    "name": "feature-engineering",
+    "domain": "python-ml",
+    "description": "Use for ML feature generation and transformation. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "feature engineering",
+      "feature pipeline",
+      "leakage"
+    ],
+    "path": "plugins/engineering-core/skills/feature-engineering/SKILL.md"
+  },
+  {
+    "name": "machine-learning-training",
+    "domain": "python-ml",
+    "description": "Use for training predictive models. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "ml training",
+      "model training",
+      "scikit-learn"
+    ],
+    "path": "plugins/engineering-core/skills/machine-learning-training/SKILL.md"
+  },
+  {
+    "name": "model-evaluation",
+    "domain": "python-ml",
+    "description": "Use for model quality, robustness and fairness evaluation. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "model evaluation",
+      "precision recall",
+      "validation split"
+    ],
+    "path": "plugins/engineering-core/skills/model-evaluation/SKILL.md"
+  },
+  {
+    "name": "model-serving",
+    "domain": "python-ml",
+    "description": "Use for deploying batch or online model inference. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "model serving",
+      "inference",
+      "model endpoint"
+    ],
+    "path": "plugins/engineering-core/skills/model-serving/SKILL.md"
+  },
+  {
+    "name": "mlops",
+    "domain": "python-ml",
+    "description": "Use for reproducible ML delivery and lifecycle. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "mlops",
+      "model registry",
+      "training pipeline"
+    ],
+    "path": "plugins/engineering-core/skills/mlops/SKILL.md"
+  },
+  {
+    "name": "deep-learning",
+    "domain": "python-ml",
+    "description": "Use for neural models justified by data and task. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "deep learning",
+      "pytorch",
+      "tensorflow"
+    ],
+    "path": "plugins/engineering-core/skills/deep-learning/SKILL.md"
+  },
+  {
+    "name": "llm-engineering",
+    "domain": "python-ml",
+    "description": "Use for LLM application and prompt/model selection. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "llm",
+      "prompt engineering",
+      "language model"
+    ],
+    "path": "plugins/engineering-core/skills/llm-engineering/SKILL.md"
+  },
+  {
+    "name": "rag-architecture",
+    "domain": "python-ml",
+    "description": "Use for retrieval augmented generation and knowledge search. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "rag",
+      "retrieval augmented",
+      "vector search"
+    ],
+    "path": "plugins/engineering-core/skills/rag-architecture/SKILL.md"
+  },
+  {
+    "name": "model-monitoring",
+    "domain": "python-ml",
+    "description": "Use for monitoring model production degradation. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "model monitoring",
+      "model drift",
+      "data drift"
+    ],
+    "path": "plugins/engineering-core/skills/model-monitoring/SKILL.md"
+  },
+  {
+    "name": "ai-safety-and-evaluation",
+    "domain": "python-ml",
+    "description": "Use for AI system misuse and reliability review. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "prompt injection",
+      "ai safety",
+      "adversarial eval"
+    ],
+    "path": "plugins/engineering-core/skills/ai-safety-and-evaluation/SKILL.md"
+  },
+  {
+    "name": "experiment-reproducibility",
+    "domain": "python-ml",
+    "description": "Use for repeatable experiments and comparisons. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "reproducibility",
+      "experiment tracking",
+      "random seed"
+    ],
+    "path": "plugins/engineering-core/skills/experiment-reproducibility/SKILL.md"
+  },
+  {
+    "name": "gcp-solutions-architecture",
+    "domain": "gcp",
+    "description": "Use for Google Cloud workload design. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "gcp",
+      "google cloud",
+      "cloud architecture"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-solutions-architecture/SKILL.md"
+  },
+  {
+    "name": "gcp-compute-selection",
+    "domain": "gcp",
+    "description": "Use for selecting GCP compute runtime. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "compute selection",
+      "compute engine",
+      "cloud run vs",
+      "gke vs"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-compute-selection/SKILL.md"
+  },
+  {
+    "name": "gcp-networking",
+    "domain": "gcp",
+    "description": "Use for GCP network design and connectivity. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "vpc",
+      "subnet",
+      "cloud armor",
+      "load balancing"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-networking/SKILL.md"
+  },
+  {
+    "name": "gcp-api-management",
+    "domain": "gcp",
+    "description": "Use for GCP API gateway and lifecycle. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "apigee",
+      "api gateway",
+      "api management"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-api-management/SKILL.md"
+  },
+  {
+    "name": "gcp-iam-security",
+    "domain": "gcp",
+    "description": "Use for GCP identity and permission design. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "gcp iam",
+      "workload identity",
+      "service account"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-iam-security/SKILL.md"
+  },
+  {
+    "name": "gcp-cloud-run",
+    "domain": "gcp",
+    "description": "Use for Cloud Run services and jobs. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "cloud run",
+      "cloud run service",
+      "cloud run job"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-cloud-run/SKILL.md"
+  },
+  {
+    "name": "gcp-gke",
+    "domain": "gcp",
+    "description": "Use for GKE workloads with justified Kubernetes needs. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "gke",
+      "google kubernetes",
+      "autopilot"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-gke/SKILL.md"
+  },
+  {
+    "name": "gcp-serverless",
+    "domain": "gcp",
+    "description": "Use for event or request driven GCP serverless work. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "cloud functions",
+      "cloud run functions",
+      "serverless"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-serverless/SKILL.md"
+  },
+  {
+    "name": "gcp-databases",
+    "domain": "gcp",
+    "description": "Use for GCP managed database selection. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "cloud sql",
+      "alloydb",
+      "spanner",
+      "firestore",
+      "bigtable",
+      "memorystore"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-databases/SKILL.md"
+  },
+  {
+    "name": "gcp-messaging",
+    "domain": "gcp",
+    "description": "Use for GCP Pub/Sub and Cloud Tasks design. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "pub/sub",
+      "pubsub",
+      "cloud tasks"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-messaging/SKILL.md"
+  },
+  {
+    "name": "gcp-storage",
+    "domain": "gcp",
+    "description": "Use for Cloud Storage object lifecycle and security. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "cloud storage",
+      "gcs",
+      "bucket"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-storage/SKILL.md"
+  },
+  {
+    "name": "gcp-data-analytics",
+    "domain": "gcp",
+    "description": "Use for BigQuery and Dataflow workloads. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "bigquery",
+      "dataflow",
+      "analytics"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-data-analytics/SKILL.md"
+  },
+  {
+    "name": "gcp-vertex-ai",
+    "domain": "gcp",
+    "description": "Use for Vertex AI model and GenAI workloads. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "vertex ai",
+      "vertex endpoint",
+      "gemini api"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-vertex-ai/SKILL.md"
+  },
+  {
+    "name": "gcp-search-and-recommendations",
+    "domain": "gcp",
+    "description": "Use for GCP managed search or recommendation selection. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "vertex ai search",
+      "retail search",
+      "commerce search",
+      "recommendation gcp"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-search-and-recommendations/SKILL.md"
+  },
+  {
+    "name": "gcp-observability",
+    "domain": "gcp",
+    "description": "Use for GCP workload logs metrics and traces. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "cloud logging",
+      "cloud monitoring",
+      "cloud trace"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-observability/SKILL.md"
+  },
+  {
+    "name": "gcp-disaster-recovery",
+    "domain": "gcp",
+    "description": "Use for GCP workload recovery planning. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "disaster recovery",
+      "rto",
+      "rpo",
+      "backup restore"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-disaster-recovery/SKILL.md"
+  },
+  {
+    "name": "gcp-cost-optimization",
+    "domain": "gcp",
+    "description": "Use for Google Cloud spending and resource efficiency. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "gcp cost",
+      "cloud cost",
+      "billing",
+      "finops"
+    ],
+    "path": "plugins/engineering-core/skills/gcp-cost-optimization/SKILL.md"
+  },
+  {
+    "name": "terraform-infrastructure",
+    "domain": "gcp",
+    "description": "Use for infrastructure as code with Terraform. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "terraform",
+      "iac",
+      "hcl"
+    ],
+    "path": "plugins/engineering-core/skills/terraform-infrastructure/SKILL.md"
+  },
+  {
+    "name": "relational-database-design",
+    "domain": "data",
+    "description": "Use for relational schema and transactions. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "relational schema",
+      "database design",
+      "foreign key"
+    ],
+    "path": "plugins/engineering-core/skills/relational-database-design/SKILL.md"
+  },
+  {
+    "name": "sql-query-optimization",
+    "domain": "data",
+    "description": "Use for slow SQL queries or excessive database IO. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "sql optimization",
+      "query plan",
+      "slow query"
+    ],
+    "path": "plugins/engineering-core/skills/sql-query-optimization/SKILL.md"
+  },
+  {
+    "name": "nosql-data-modeling",
+    "domain": "data",
+    "description": "Use for document or key-value store data design. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "nosql",
+      "mongodb",
+      "document database"
+    ],
+    "path": "plugins/engineering-core/skills/nosql-data-modeling/SKILL.md"
+  },
+  {
+    "name": "database-indexing",
+    "domain": "data",
+    "description": "Use for database index selection. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "indexing",
+      "composite index",
+      "covering index"
+    ],
+    "path": "plugins/engineering-core/skills/database-indexing/SKILL.md"
+  },
+  {
+    "name": "database-migrations",
+    "domain": "data",
+    "description": "Use for safe data/schema evolution. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "schema migration",
+      "expand contract",
+      "backfill"
+    ],
+    "path": "plugins/engineering-core/skills/database-migrations/SKILL.md"
+  },
+  {
+    "name": "caching-strategies",
+    "domain": "data",
+    "description": "Use for cache selection and invalidation. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "cache",
+      "caching",
+      "stampede",
+      "ttl"
+    ],
+    "path": "plugins/engineering-core/skills/caching-strategies/SKILL.md"
+  },
+  {
+    "name": "redis-engineering",
+    "domain": "data",
+    "description": "Use for Redis cache and data structure use. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "redis",
+      "memorystore",
+      "distributed cache"
+    ],
+    "path": "plugins/engineering-core/skills/redis-engineering/SKILL.md"
+  },
+  {
+    "name": "kafka-engineering",
+    "domain": "data",
+    "description": "Use for Kafka producer and consumer reliability. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "kafka",
+      "consumer offset",
+      "kafka consumer"
+    ],
+    "path": "plugins/engineering-core/skills/kafka-engineering/SKILL.md"
+  },
+  {
+    "name": "messaging-and-streaming",
+    "domain": "data",
+    "description": "Use for asynchronous broker or streaming choices. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "message queue",
+      "streaming",
+      "broker"
+    ],
+    "path": "plugins/engineering-core/skills/messaging-and-streaming/SKILL.md"
+  },
+  {
+    "name": "distributed-consistency",
+    "domain": "data",
+    "description": "Use for cross-service invariants and transactions. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "distributed transaction",
+      "eventual consistency",
+      "saga"
+    ],
+    "path": "plugins/engineering-core/skills/distributed-consistency/SKILL.md"
+  },
+  {
+    "name": "search-engineering",
+    "domain": "data",
+    "description": "Use for full-text, semantic or hybrid search. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "search engine",
+      "elasticsearch",
+      "full-text",
+      "hybrid search"
+    ],
+    "path": "plugins/engineering-core/skills/search-engineering/SKILL.md"
+  },
+  {
+    "name": "recommendation-systems",
+    "domain": "data",
+    "description": "Use for personalized or related item ranking. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "recommendation",
+      "recommender",
+      "ranking"
+    ],
+    "path": "plugins/engineering-core/skills/recommendation-systems/SKILL.md"
+  },
+  {
+    "name": "capacity-planning",
+    "domain": "data",
+    "description": "Use for traffic resource and growth estimates. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "capacity",
+      "rps",
+      "concurrency estimate"
+    ],
+    "path": "plugins/engineering-core/skills/capacity-planning/SKILL.md"
+  },
+  {
+    "name": "performance-engineering",
+    "domain": "data",
+    "description": "Use for system latency throughput and resource improvement. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "performance",
+      "latency",
+      "throughput"
+    ],
+    "path": "plugins/engineering-core/skills/performance-engineering/SKILL.md"
+  },
+  {
+    "name": "secure-coding",
+    "domain": "security-release",
+    "description": "Use for security-sensitive code or general secure implementation. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "secure coding",
+      "injection",
+      "security"
+    ],
+    "path": "plugins/engineering-core/skills/secure-coding/SKILL.md"
+  },
+  {
+    "name": "threat-modeling",
+    "domain": "security-release",
+    "description": "Use for new trust boundaries or sensitive system changes. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "threat model",
+      "stride",
+      "trust boundary"
+    ],
+    "path": "plugins/engineering-core/skills/threat-modeling/SKILL.md"
+  },
+  {
+    "name": "application-security",
+    "domain": "security-release",
+    "description": "Use for application-wide security review. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "appsec",
+      "owasp",
+      "security review"
+    ],
+    "path": "plugins/engineering-core/skills/application-security/SKILL.md"
+  },
+  {
+    "name": "api-security",
+    "domain": "security-release",
+    "description": "Use for API abuse and access-control review. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "api security",
+      "bola",
+      "rate limiting"
+    ],
+    "path": "plugins/engineering-core/skills/api-security/SKILL.md"
+  },
+  {
+    "name": "secrets-management",
+    "domain": "security-release",
+    "description": "Use for secret storage, use and rotation. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "secret",
+      "credential",
+      "key vault",
+      "secret manager"
+    ],
+    "path": "plugins/engineering-core/skills/secrets-management/SKILL.md"
+  },
+  {
+    "name": "software-supply-chain-security",
+    "domain": "security-release",
+    "description": "Use for build and dependency provenance. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "supply chain",
+      "sbom",
+      "provenance"
+    ],
+    "path": "plugins/engineering-core/skills/software-supply-chain-security/SKILL.md"
+  },
+  {
+    "name": "dependency-vulnerability-management",
+    "domain": "security-release",
+    "description": "Use for dependency CVE triage and updates. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "cve",
+      "vulnerability",
+      "dependency audit"
+    ],
+    "path": "plugins/engineering-core/skills/dependency-vulnerability-management/SKILL.md"
+  },
+  {
+    "name": "docker-engineering",
+    "domain": "security-release",
+    "description": "Use for container build and runtime. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "docker",
+      "dockerfile",
+      "container"
+    ],
+    "path": "plugins/engineering-core/skills/docker-engineering/SKILL.md"
+  },
+  {
+    "name": "kubernetes-engineering",
+    "domain": "security-release",
+    "description": "Use for Kubernetes deployment and operations. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "kubernetes",
+      "k8s",
+      "helm"
+    ],
+    "path": "plugins/engineering-core/skills/kubernetes-engineering/SKILL.md"
+  },
+  {
+    "name": "ci-cd-engineering",
+    "domain": "security-release",
+    "description": "Use for automated build test and delivery. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "ci/cd",
+      "pipeline",
+      "continuous delivery"
+    ],
+    "path": "plugins/engineering-core/skills/ci-cd-engineering/SKILL.md"
+  },
+  {
+    "name": "github-workflows",
+    "domain": "security-release",
+    "description": "Use for GitHub Actions workflow design. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "github actions",
+      "github workflow",
+      "actions yaml"
+    ],
+    "path": "plugins/engineering-core/skills/github-workflows/SKILL.md"
+  },
+  {
+    "name": "infrastructure-security",
+    "domain": "security-release",
+    "description": "Use for cloud and platform hardening. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "infrastructure security",
+      "cloud hardening",
+      "firewall"
+    ],
+    "path": "plugins/engineering-core/skills/infrastructure-security/SKILL.md"
+  },
+  {
+    "name": "site-reliability-engineering",
+    "domain": "security-release",
+    "description": "Use for reliability goals and operational readiness. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "sre",
+      "slo",
+      "error budget"
+    ],
+    "path": "plugins/engineering-core/skills/site-reliability-engineering/SKILL.md"
+  },
+  {
+    "name": "incident-response",
+    "domain": "security-release",
+    "description": "Use for production incident diagnosis and recovery. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "incident",
+      "outage",
+      "production failure"
+    ],
+    "path": "plugins/engineering-core/skills/incident-response/SKILL.md"
+  },
+  {
+    "name": "automated-testing",
+    "domain": "security-release",
+    "description": "Use for test strategy for code changes. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "automated test",
+      "regression",
+      "test strategy"
+    ],
+    "path": "plugins/engineering-core/skills/automated-testing/SKILL.md"
+  },
+  {
+    "name": "contract-testing",
+    "domain": "security-release",
+    "description": "Use for API and event compatibility across consumers. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "contract test",
+      "consumer driven",
+      "pact"
+    ],
+    "path": "plugins/engineering-core/skills/contract-testing/SKILL.md"
+  },
+  {
+    "name": "load-testing",
+    "domain": "security-release",
+    "description": "Use for performance and capacity validation. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "load test",
+      "k6",
+      "stress test"
+    ],
+    "path": "plugins/engineering-core/skills/load-testing/SKILL.md"
+  },
+  {
+    "name": "mutation-testing",
+    "domain": "security-release",
+    "description": "Use for test-suite effectiveness evaluation. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "mutation test",
+      "stryker",
+      "mutmut"
+    ],
+    "path": "plugins/engineering-core/skills/mutation-testing/SKILL.md"
+  },
+  {
+    "name": "release-validation",
+    "domain": "security-release",
+    "description": "Use for pre-release quality and evidence gates. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "release gate",
+      "publish",
+      "release validation"
+    ],
+    "path": "plugins/engineering-core/skills/release-validation/SKILL.md"
+  },
+  {
+    "name": "token-optimization",
+    "domain": "security-release",
+    "description": "Use for limited agent budget or excessive context. Apply targeted engineering decisions and verify the resulting behavior against requirements.",
+    "keywords": [
+      "token budget",
+      "context window",
+      "token optimization"
+    ],
+    "path": "plugins/engineering-core/skills/token-optimization/SKILL.md"
+  }
+]

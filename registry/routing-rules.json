@@ -1,0 +1,27 @@
+{
+  "max_skills": 6,
+  "high_risk": [
+    "authorization",
+    "security",
+    "migration",
+    "distributed transaction",
+    "production",
+    "publish"
+  ],
+  "complex": [
+    "architecture",
+    "ambiguous",
+    "greenfield",
+    "microservices",
+    "micro-frontend",
+    "system design"
+  ],
+  "budgets": {
+    "max_turns": 20,
+    "max_agents": 3,
+    "max_refinement_rounds": 5,
+    "max_tool_output_chars": 12000,
+    "max_task_tokens": 30000,
+    "max_wall_seconds": 600
+  }
+}

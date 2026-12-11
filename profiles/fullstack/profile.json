@@ -1,0 +1,17 @@
+{
+  "domains": [
+    "architecture",
+    "dotnet",
+    "react",
+    "python-ml",
+    "gcp",
+    "data",
+    "security-release"
+  ],
+  "optional_plugins": [
+    "csharp-lsp",
+    "typescript-lsp",
+    "pyright-lsp"
+  ],
+  "external_tools_enabled": false
+}

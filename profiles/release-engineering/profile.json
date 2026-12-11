@@ -1,0 +1,9 @@
+{
+  "domains": [
+    "architecture",
+    "security-release",
+    "gcp"
+  ],
+  "optional_plugins": [],
+  "external_tools_enabled": false
+}

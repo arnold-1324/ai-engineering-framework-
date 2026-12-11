@@ -1,0 +1,9 @@
+{
+  "skills": 119,
+  "agents": 10,
+  "profiles": 8,
+  "errors": [
+    "/mnt/data/ai-engineering-framework/reports/validation.json: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "scope": "offline structural subset"
+}

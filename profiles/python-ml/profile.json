@@ -1,0 +1,11 @@
+{
+  "domains": [
+    "architecture",
+    "python-ml",
+    "data"
+  ],
+  "optional_plugins": [
+    "pyright-lsp"
+  ],
+  "external_tools_enabled": false
+}

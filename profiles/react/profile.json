@@ -1,0 +1,10 @@
+{
+  "domains": [
+    "architecture",
+    "react"
+  ],
+  "optional_plugins": [
+    "typescript-lsp"
+  ],
+  "external_tools_enabled": false
+}

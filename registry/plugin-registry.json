@@ -1,0 +1,83 @@
+[
+  {
+    "name": "csharp-lsp",
+    "purpose": "C# symbols",
+    "prerequisite": "csharp-ls",
+    "status": "candidate; no installation or immutable source audit performed",
+    "enabled": false,
+    "marketplace": "claude-plugins-official",
+    "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+    "name": "typescript-lsp",
+    "purpose": "TypeScript symbols",
+    "prerequisite": "typescript-language-server",
+    "status": "candidate; no installation or immutable source audit performed",
+    "enabled": false,
+    "marketplace": "claude-plugins-official",
+    "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+    "name": "pyright-lsp",
+    "purpose": "Python symbols",
+    "prerequisite": "pyright-langserver",
+    "status": "candidate; no installation or immutable source audit performed",
+    "enabled": false,
+    "marketplace": "claude-plugins-official",
+    "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+    "name": "context7",
+    "purpose": "versioned external docs",
+    "prerequisite": "network access; inspect current MCP config",
+    "status": "candidate; no installation or immutable source audit performed",
+    "enabled": false,
+    "marketplace": "claude-plugins-official",
+    "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+    "name": "github",
+    "purpose": "remote repository operations",
+    "prerequisite": "authorized GitHub access",
+    "status": "candidate; no installation or immutable source audit performed",
+    "enabled": false,
+    "marketplace": "claude-plugins-official",
+    "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+    "name": "playwright",
+    "purpose": "browser integration",
+    "prerequisite": "browser installation and reviewed server",
+    "status": "candidate; no installation or immutable source audit performed",
+    "enabled": false,
+    "marketplace": "claude-plugins-official",
+    "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+    "name": "security-guidance",
+    "purpose": "additional security review",
+    "prerequisite": "may invoke models and read diffs",
+    "status": "candidate; no installation or immutable source audit performed",
+    "enabled": false,
+    "marketplace": "claude-plugins-official",
+    "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+    "name": "plugin-dev",
+    "purpose": "plugin authoring",
+    "prerequisite": "only during framework development",
+    "status": "candidate; no installation or immutable source audit performed",
+    "enabled": false,
+    "marketplace": "claude-plugins-official",
+    "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+    "name": "superpowers",
+    "purpose": "alternative workflow",
+    "prerequisite": "overlaps core; not selected",
+    "status": "candidate; no installation or immutable source audit performed",
+    "enabled": false,
+    "marketplace": null,
+    "source": "https://github.com/obra/superpowers"
+  }
+]

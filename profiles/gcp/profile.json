@@ -1,0 +1,8 @@
+{
+  "domains": [
+    "architecture",
+    "gcp"
+  ],
+  "optional_plugins": [],
+  "external_tools_enabled": false
+}

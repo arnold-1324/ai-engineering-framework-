@@ -1,0 +1,97 @@
+[
+  {
+    "url": "https://code.claude.com/docs/en/plugins",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://code.claude.com/docs/en/plugins-reference",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://code.claude.com/docs/en/skills",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://code.claude.com/docs/en/sub-agents",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://code.claude.com/docs/en/hooks",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://code.claude.com/docs/en/settings",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://code.claude.com/docs/en/mcp",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://code.claude.com/docs/en/costs",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://agentskills.io/specification",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://github.com/anthropics/claude-plugins-official",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/best-practices?view=aspnetcore-10.0",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/gke-and-cloud-run",
+    "reviewed_on": "2026-12-11",
+    "scope": "documentation review; installed runtime compatibility unverified"
+  },
+  {
+    "url": "https://cloud.google.com/architecture/framework",
+    "reviewed_on": null,
+    "scope": "reference candidate; verify before use"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/",
+    "reviewed_on": null,
+    "scope": "reference candidate; verify before use"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+    "reviewed_on": null,
+    "scope": "reference candidate; verify before use"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/dotnet/architecture/",
+    "reviewed_on": null,
+    "scope": "reference candidate; verify before use"
+  },
+  {
+    "url": "https://owasp.org/www-project-top-ten/",
+    "reviewed_on": null,
+    "scope": "reference candidate; verify before use"
+  },
+  {
+    "url": "https://react.dev/learn",
+    "reviewed_on": null,
+    "scope": "reference candidate; verify before use"
+  },
+  {
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+    "reviewed_on": null,
+    "scope": "reference candidate; verify before use"
+  }
+]

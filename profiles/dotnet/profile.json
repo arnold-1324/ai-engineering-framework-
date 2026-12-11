@@ -1,0 +1,11 @@
+{
+  "domains": [
+    "architecture",
+    "dotnet",
+    "data"
+  ],
+  "optional_plugins": [
+    "csharp-lsp"
+  ],
+  "external_tools_enabled": false
+}

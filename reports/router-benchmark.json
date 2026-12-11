@@ -1,0 +1,7 @@
+{
+  "runs": 30,
+  "median_ms": 1.4528069999641957,
+  "min_ms": 1.3490909999518408,
+  "max_ms": 11.427602000026127,
+  "scope": "local Python routing only; not provider token benchmark"
+}

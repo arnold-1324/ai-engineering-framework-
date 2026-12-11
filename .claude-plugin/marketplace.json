@@ -1,0 +1,13 @@
+{
+  "name": "ai-engineering-framework",
+  "owner": {
+    "name": "Framework maintainers"
+  },
+  "plugins": [
+    {
+      "name": "engineering-core",
+      "source": "./plugins/engineering-core",
+      "description": "Engineering workflows and specialist agents."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "revision": "b0a0bcdd00816938dd4ce0d038a1b80b6e3e2a6de7432ca0ad24e40cdcd2b158",
+  "dimensions": {},
+  "gates": {
+    "critical_tests": {
+      "status": "blocked",
+      "evidence": []
+    },
+    "schemas": {
+      "status": "blocked",
+      "evidence": []
+    },
+    "security": {
+      "status": "blocked",
+      "evidence": []
+    },
+    "secrets": {
+      "status": "blocked",
+      "evidence": []
+    },
+    "no_blockers": {
+      "status": "blocked",
+      "evidence": []
+    },
+    "independent_review": {
+      "status": "blocked",
+      "evidence": []
+    },
+    "smoke": {
+      "status": "blocked",
+      "evidence": []
+    },
+    "baseline": {
+      "status": "blocked",
+      "evidence": []
+    },
+    "holdout": {
+      "status": "blocked",
+      "evidence": []
+    }
+  },
+  "offline_checks": {
+    "structural_validation": {
+      "skills": 119,
+      "agents": 10,
+      "profiles": 8,
+      "errors": [
+        "/mnt/data/ai-engineering-framework/reports/validation.json: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "scope": "offline structural subset"
+    },
+    "unit_tests_passed": 24,
+    "secret_pattern_findings": [],
+    "secret_scan_scope": "four common key patterns only; full security audit blocked",
+    "router_performance": {
+      "runs": 30,
+      "median_ms": 1.4528069999641957,
+      "min_ms": 1.3490909999518408,
+      "max_ms": 11.427602000026127,
+      "scope": "local Python routing only; not provider token benchmark"
+    }
+  }
+}

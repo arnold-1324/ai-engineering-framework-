@@ -1,0 +1,8 @@
+{
+  "domains": [
+    "architecture",
+    "security-release"
+  ],
+  "optional_plugins": [],
+  "external_tools_enabled": false
+}
